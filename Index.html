@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Landing Page</title>
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="navbar.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NAVBAR
+         ===================================================== -->
+<div class="navbar">
+
+    <h1>Hexa 2.0</h1>
+
+    <!-- Hamburger -->
+    <button class="btn-hamburger" aria-label="Open navigation">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- Desktop Navigation -->
+    <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#case-studies">Case studies</a></li>
+    </ul>
+
+    <!-- Desktop Button -->
+    <div class="buttons">
+        <button>Shop Now</button>
+    </div>
+
+</div>
+
+
+<!-- =================================
+     MOBILE SIDEBAR
+================================= -->
+
+<div class="sidebar-overlay"></div>
+
+<aside class="mobile-sidebar">
+
+    <div class="sidebar-header">
+
+        <h2>Hexa 2.0</h2>
+
+        <button class="sidebar-close" aria-label="Close navigation">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <a href="#home">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="#product">
+            <i class="fa-solid fa-box"></i>
+            <span>Product</span>
+        </a>
+
+        <a href="#about">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>About us</span>
+        </a>
+
+        <a href="#contact">
+            <i class="fa-solid fa-envelope"></i>
+            <span>Contact</span>
+        </a>
+
+        <a href="#testimonials">
+            <i class="fa-solid fa-star"></i>
+            <span>Testimonials</span>
+        </a>
+
+        <a href="#case-studies">
+            <i class="fa-solid fa-briefcase"></i>
+            <span>Case studies</span>
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-footer">
+
+        <button class="sidebar-shop">
+            Shop Now
+        </button>
+
+    </div>
+
+</aside>
+
+    <!-- =====================================================
+         HERO SECTION
+         Full-screen cinematic video background
+         ===================================================== -->
+
+
+    <div class="herosection">
+
+        <!-- Hero background video -->
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="./assets/63970-509068415_medium.mp4" type="video/mp4">
+        </video>
+
+
+        <!-- Dark overlay over the hero video -->
+        <div class="hero-overlay"></div>
+
+
+        <!-- Hero text/content -->
+        <div class="content-hero">
+
+            <!-- Announcement -->
+            <p class="hero-Announcement">
+                Hexa 2.0 Released
+            </p>
+
+            <!-- Hero heading -->
+            <h1>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </h1>
+
+            <!-- Hero description -->
+            <p class="hero-description">
+                lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor
+                incididunt ut labore et
+                dolore magna aliqua. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quae quis sint
+                deleniti
+                laborum veritatis quaerat nesciunt dignissimos ad voluptas nemo?
+            </p>
+
+            <!-- Hero buttons -->
+            <div class="buttons-hero">
+                <button>Learn More</button>
+                <button>Shop Now</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+    ABOUT SECTION
+    
+    This is the section that GSAP will use for the
+    cinematic takeover animation.
+    ===================================================== -->
+
+    <div class="about-section">
+
+        <!-- About section overlay -->
+        <div class="hero-overlay"></div>
+
+
+        <!-- =================================================
+        ABOUT CONTENT
+        
+        GSAP selector:
+        .about-content
+        ================================================= -->
+
+        <div class="about-content">
+
+            <h1>About Hexa 2.0</h1>
+
+            <h2>
+                Built for
+                <span>what comes next.</span>
+            </h2>
+
+            <p class="about-description">
+                Hexa 2.0 brings powerful technology together with a simple, beautiful experience designed for the
+                future. Built with innovation at its core, it transforms complex ideas into intuitive solutions,
+                delivering seamless performance, effortless interaction, and a smarter way to experience what’s
+                next.
+            </p>
+
+        </div>
+
+
+
+        <!-- =================================================
+        ABOUT VIDEO
+        
+        GSAP selector:
+        .about-video-box
+        ================================================= -->
+
+        <div class="about-video-box">
+
+            <video class="about-video" autoplay muted loop playsinline controls>
+                <source src="./assets/12097119_3840_2160_30fps.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+
+
+        <!-- =================================================
+    INFORMATION TAGS
+    
+    GSAP selector:
+    .info-tags
+    ================================================= -->
+
+        <div class="info-tags">
+
+            <h3>Performance</h3>
+
+            <span class="info-tag-separator"></span>
+
+            <h3>Design</h3>
+
+            <span class="info-tag-separator"></span>
+
+            <h3>Innovation</h3>
+
+        </div>
+
+    </div>
+    <div class="features">
+        <h2>WHAT MAKES <span>HEXA 2.0</span> DIFFERENT?</h2>
+        <div class="tag-boxes">
+            <div class="tag">PERFORMANCE <span>100%</span></div>
+            <div class="tag">RESPONSE TIME <span>0.2s</span></div>
+            <div class="tag">UPTIME <span>99.9%</span></div>
+            <div class="tag">EFFICIENCY <span>98%</span></div>
+            <div class="tag">SECURITY <span>100%</span></div>
+            <div class="tag">USER SATISFACTION <span>98%</span></div>
+        </div>
+    </div>
+    <section class="how-it-works">
+
+        <div class="how-header">
+            <p class="section-label">HOW IT WORKS</p>
+
+            <h2>
+                Technology that
+                <span>works for you.</span>
+            </h2>
+
+            <p class="section-description">
+                Hexa 2.0 simplifies complex technology into a seamless experience.
+                From the first interaction to the final result, everything is
+                designed to feel effortless.
+            </p>
+        </div>
+
+
+        <div class="steps-container">
+
+            <!-- Step 01 -->
+            <div class="step">
+                <span class="step-number">01</span>
+
+                <div class="step-content">
+                    <h3>Discover</h3>
+
+                    <p>
+                        Explore a smarter way to interact with powerful technology.
+                        Everything you need is brought together in one simple experience.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Step 02 -->
+            <div class="step">
+                <span class="step-number">02</span>
+
+                <div class="step-content">
+                    <h3>Connect</h3>
+
+                    <p>
+                        Connect your tools, data, and workflow without unnecessary
+                        complexity. Hexa 2.0 keeps everything working together seamlessly.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Step 03 -->
+            <div class="step">
+                <span class="step-number">03</span>
+
+                <div class="step-content">
+                    <h3>Experience</h3>
+
+                    <p>
+                        Experience fast performance, intuitive controls, and a
+                        beautifully designed interface built around the way you work.
+                    </p>
+                </div>
+            </div>
+
+
+            <!-- Step 04 -->
+            <div class="step">
+                <span class="step-number">04</span>
+
+                <div class="step-content">
+                    <h3>Transform</h3>
+
+                    <p>
+                        Turn ideas into results with a platform designed to adapt,
+                        scale, and evolve with what comes next.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         GSAP CDN
+         ===================================================== -->
+
+    <!-- GSAP core -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <!-- GSAP ScrollTrigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+
+    <!-- =====================================================
+         YOUR JAVASCRIPT
+         ===================================================== -->
+    <script src="scripts/nav.js"></script>
+    <script src="scripts/script.js"></script>
+
+</body>
+
+</html>
